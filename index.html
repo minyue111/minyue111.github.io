@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>minyue111</title>
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --text: #1c2330;
+    --muted: #6b7484;
+    --accent: #2f6fed;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .wrap { width: 100%; max-width: 560px; }
+  .avatar {
+    width: 72px; height: 72px; border-radius: 50%;
+    background: linear-gradient(135deg, #2f6fed, #7b5cff);
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 28px; font-weight: 700;
+    margin-bottom: 18px;
+    box-shadow: 0 6px 18px rgba(47,111,237,.28);
+  }
+  h1 { font-size: 30px; font-weight: 800; letter-spacing: -0.5px; }
+  .sub { color: var(--muted); margin-top: 8px; font-size: 15px; line-height: 1.7; }
+  .cards { display: grid; gap: 14px; margin-top: 26px; }
+  .card {
+    background: var(--card); border-radius: 14px; padding: 18px 20px;
+    box-shadow: 0 2px 10px rgba(20,30,50,.06);
+    border: 1px solid rgba(20,30,50,.05);
+  }
+  .card h2 { font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 8px; }
+  .card p { font-size: 15px; line-height: 1.75; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .btn {
+    display: inline-block; padding: 9px 16px; border-radius: 999px;
+    background: #eef3ff; color: var(--accent); font-size: 14px; font-weight: 600;
+  }
+  .btn:hover { background: #e0eaff; text-decoration: none; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 26px; text-align: center; }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="avatar">M</div>
+    <h1>minyue111</h1>
+    <p class="sub">你好，欢迎来到我的 GitHub 主页。这是我用 GitHub Pages 搭的第一个小网站，正在慢慢学习用代码记录和分享。</p>
+
+    <div class="cards">
+      <section class="card">
+        <h2>关于我</h2>
+        <p>GitHub 新手，刚开始探索。这里会陆续放我的学习笔记和小作品。</p>
+      </section>
+      <section class="card">
+        <h2>我的 GitHub</h2>
+        <div class="links">
+          <a class="btn" href="https://github.com/minyue111" target="_blank" rel="noopener">GitHub 主页</a>
+          <a class="btn" href="https://github.com/minyue111/hello-github" target="_blank" rel="noopener">第一个仓库</a>
+        </div>
+      </section>
+    </div>
+
+    <footer>© 2026 minyue111 · 由 GitHub Pages 托管</footer>
+  </main>
+</body>
+</html>
